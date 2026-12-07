@@ -545,7 +545,6 @@ export const es: Dictionary = {
     },
     direct: {
       email: 'Correo',
-      whatsapp: 'WhatsApp',
       instagram: 'Instagram',
       meeting: 'Llamada',
       meetingText: 'Agendar 30 minutos',

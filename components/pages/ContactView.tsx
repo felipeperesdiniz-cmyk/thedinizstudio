@@ -242,19 +242,6 @@ export function ContactView({ t }: { t: Dictionary }) {
                 </dd>
               </div>
               <div className="border-b border-line py-5">
-                <dt className="label">{t.contact.direct.whatsapp}</dt>
-                <dd className="mt-2">
-                  <a
-                    href={SITE.whatsapp}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    className="group inline-flex text-primary"
-                  >
-                    <span className="link-underline pb-1">{SITE.phone}</span>
-                  </a>
-                </dd>
-              </div>
-              <div className="border-b border-line py-5">
                 <dt className="label">{t.contact.direct.instagram}</dt>
                 <dd className="mt-2">
                   <a

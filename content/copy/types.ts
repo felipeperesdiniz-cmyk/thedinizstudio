@@ -251,7 +251,7 @@ export interface Dictionary {
       failure: string
       errors: { name: string; email: string; message: string }
     }
-    direct: { email: string; whatsapp: string; instagram: string; meeting: string; meetingText: string }
+    direct: { email: string; instagram: string; meeting: string; meetingText: string }
   }
   footer: {
     sections: { work: string; services: string; industries: string; studio: string }

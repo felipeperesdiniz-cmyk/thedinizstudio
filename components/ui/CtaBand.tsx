@@ -28,9 +28,6 @@ export function CtaBand({ locale, t }: { locale: Locale; t: Dictionary }) {
           <a href={`mailto:${SITE.email}`} className="hover:text-primary">
             {SITE.email}
           </a>
-          <a href={SITE.whatsapp} target="_blank" rel="noreferrer noopener" className="hover:text-primary">
-            {t.contact.direct.whatsapp} {SITE.phone}
-          </a>
         </p>
       </Reveal>
     </section>

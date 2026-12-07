@@ -256,9 +256,6 @@ export function Nav({ locale, alternates, t }: NavProps) {
               <a href={`mailto:${SITE.email}`} className="hover:text-primary">
                 {SITE.email}
               </a>
-              <a href={SITE.whatsapp} target="_blank" rel="noreferrer noopener" className="whitespace-nowrap hover:text-primary">
-                WhatsApp {SITE.phone}
-              </a>
               <a href={SITE.instagram} target="_blank" rel="noreferrer noopener" className="hover:text-primary">
                 Instagram {SITE.handle}
               </a>

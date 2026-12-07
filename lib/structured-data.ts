@@ -10,7 +10,6 @@ const organisation = (t: Dictionary) => ({
   name: SITE.name,
   url: SITE.url,
   email: SITE.email,
-  telephone: SITE.phone,
   logo: `${SITE.url}/apple-icon.png`,
   image: `${SITE.url}/og-image.jpg`,
   description: t.meta.tagline,
